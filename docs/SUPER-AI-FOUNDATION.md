@@ -8,7 +8,7 @@ This is the first reviewable foundation change for the MEA BOKO SUPER AI impleme
 - Development branch: `feature/mea-boko-super-ai-foundation`
 - Base branch: `main`
 - Scope of this change: architecture, integration contracts, security and staged rollout documentation.
-- Runtime status: this repository currently contains a master build prompt and a Supabase MCP setup command; it does not yet contain an application backend or frontend to deploy. This PR therefore does not claim that an application has been built or deployed.
+- Runtime status: this PR adds the initial FastAPI API skeleton, configuration loading, a safe health endpoint, smoke tests and pull-request CI. It does not yet include AI provider calls, database writes, a frontend, or a production deployment.
 
 ## Product objective
 
